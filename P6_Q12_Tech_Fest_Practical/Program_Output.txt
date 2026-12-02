@@ -1,0 +1,47 @@
+====================================================================
+TECH FEST TIMETABLE PARSER & CLASH DETECTOR
+====================================================================
+
+1. EXTRACTED EVENT DETAILS
+E1: Hackathon Briefing | Hall A | 10:00-11:30 | Duration: 90 min
+E2: Python Quiz | Lab 3 | 11:00-12:00 | Duration: 60 min
+E3: AI Panel | Hall A | 11:15-12:30 | Duration: 75 min
+E4: Robo Race | Lab 3 | 12:00-13:00 | Duration: 60 min
+E5: Startup Pitch | Hall B | 14:00-15:30 | Duration: 90 min
+E6: Code Golf | Lab 1 | 14:30-15:00 | Duration: 30 min
+
+2. STUDENT-WISE SCHEDULING CLASHES
+Meera: E1 (Hackathon Briefing) clashes with E2 (Python Quiz)
+Kunal: No clashes
+Ritu: E5 (Startup Pitch) clashes with E6 (Code Golf)
+Sahil: No clashes
+
+3. VENUE DOUBLE-BOOKINGS
+Hall A: E1 (Hackathon Briefing) and E3 (AI Panel)
+
+4. EVENTS WITH NO REGISTRATIONS
+No events without registrations.
+
+5. PANDAS DATAFRAME
+Event ID         Event Name  Venue Start   End  Duration (minutes)  Registrations
+      E1 Hackathon Briefing Hall A 10:00 11:30                  90              2
+      E2        Python Quiz  Lab 3 11:00 12:00                  60              2
+      E3           AI Panel Hall A 11:15 12:30                  75              1
+      E4          Robo Race  Lab 3 12:00 13:00                  60              2
+      E5      Startup Pitch Hall B 14:00 15:30                  90              2
+      E6          Code Golf  Lab 1 14:30 15:00                  30              2
+
+6. GANTT CHART SAVED AS: gantt_chart.png
+Figure(1000x500)
+
+ERRORS:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

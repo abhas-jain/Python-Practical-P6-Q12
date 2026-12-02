@@ -1,0 +1,15 @@
+P6-Q12 — FOLLOW-UP ANSWERS
+
+B1. Which students have clashes and between which events? Did Kunal's E2 and E4 clash?
+
+Meera has a clash between E1 (Hackathon Briefing, 10:00–11:30) and E2 (Python Quiz, 11:00–12:00).
+Ritu has a clash between E5 (Startup Pitch, 14:00–15:30) and E6 (Code Golf, 14:30–15:00).
+Kunal and Sahil have no clashes.
+
+Kunal's E2 and E4 do not clash. E2 ends at 12:00 and E4 starts at 12:00. Using the condition start1 < end2 and start2 < end1, the intervals only touch at 12:00 and do not overlap.
+
+B2. Which venue is double-booked and for which events? Which events have no registrations?
+
+Hall A is double-booked for E1 (Hackathon Briefing, 10:00–11:30) and E3 (AI Panel, 11:15–12:30), because these events overlap from 11:15 to 11:30.
+
+There are no events without registrations. Every event E1 to E6 appears in at least one student's registration list.

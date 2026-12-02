@@ -1,0 +1,15 @@
+Develop a Python program for the practical examination question P6-Q12: Tech Fest Timetable Parser & Clash Detector.
+
+Use the supplied schedule.html file and the exact event details and student registrations in the question paper.
+
+Requirements:
+1. Use BeautifulSoup to parse every li element with class="event".
+2. Read the event ID, venue, start time, end time from data-* attributes and the event name from its text.
+3. Convert event times into minutes or datetime values.
+4. Detect time clashes for each student using the condition start1 < end2 and start2 < end1.
+5. Detect overlapping events booked in the same venue.
+6. Use sets to identify events that no student registered for.
+7. Create a Pandas DataFrame containing event details, duration, and registration count.
+8. Plot a horizontal Gantt-style chart using matplotlib.pyplot.barh with left=start.
+9. Use meaningful variable names, comments, and beginner-friendly Python.
+10. Save the chart as gantt_chart.png and print clear results.
